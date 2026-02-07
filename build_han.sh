@@ -1,0 +1,2 @@
+export LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$CONDA_PREFIX/lib64:$CONDA_PREFIX/lib/python3.10/site-packages/nvidia/cudnn/lib:$LD_LIBRARY_PATH
+./Examples/Stereo-Inertial/stereo_inertial_euroc ./Vocabulary/voc_binary_tartan_8u_6.yml.gz ./Examples/Stereo-Inertial/EuRoC.yaml ../slam_dataset/EuRoc/MH_04_difficult/  ./Examples/Stereo-Inertial/EuRoC_TimeStamps/MH04.txt  MH04_si
